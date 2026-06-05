@@ -1,0 +1,1575 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>Food page</title>
+
+   <meta name = "viewport" content = "width=device-width,initial-scale=1.0">
+
+  <style>
+
+    body {
+
+      font-family: Arial;
+
+      margin: 0;
+
+      padding: 20px;
+
+      background: #f8f8f8;
+
+    }
+lp{
+position: absolute;
+top: 50px;
+left:350px;
+border-radius: 15px;
+background-color: rgb(67, 203, 248);
+padding: 5px;
+
+
+    }
+  lp:hover {
+
+      background: rgb(243, 212, 37);
+
+
+    }
+
+.search-box{
+
+    flex:1;
+
+    height:60px;
+
+    background:#222;
+
+    border-radius:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 18px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+
+}
+
+.search-icon{
+
+    color:white;
+
+    font-size:20px;
+
+    margin-right:10px;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+
+
+    h2 {
+
+      text-align: center;
+
+    }
+ 
+
+    .grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 15px;
+
+      margin-top: 20px;
+
+    }
+
+    .item {
+
+      background: white;
+
+      padding: 12px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+      text-align: center;
+
+    }
+
+    .price {
+
+      font-weight: bold;
+
+      margin: 5px 0;
+
+    }
+
+    button {
+
+      padding: 8px 12px;
+
+      border: none;
+
+      background: green;
+
+      color: white;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+    }
+
+    button:hover {
+
+      background: rgb(15, 58, 13);
+
+    }
+
+    /* mobile responsive */
+
+    @media (max-width: 768px) {
+
+      .grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+      }
+
+    }
+
+    @media (max-width: 480px) {
+
+      .grid {
+
+        grid-template-columns: repeat(1, 1fr);
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<h2> 🍽️ Food Menu</h2>
+
+
+
+
+    <div class="search-container">
+
+        <div class="search-box">
+
+            <span class="search-icon">🔍</span>
+
+            <input type="text" placeholder="Search food..." id="searchInput">
+
+        </div>
+      </div>
+
+
+<lp
+ onclick="jh()">About</lp>
+<script>
+  function jh(){
+    alert("Marka koobaad ku dhufo cuntada aad rabtid\n marka labaad dheh 'continue to payment'\nmarka saddaxaad telebirr taabo\nmarka afraad lambarka Maamuus koobiyeeso\nkadibna lacagta meesha ku qoran ebirr uugu dir lambarka maamuus ed koobiyeesay\nkadibna transactionID ka soo koopiyee\n Transaction ID waa qoraalka ka soo muuqda ebirr da markaad lacag dirtid kaasoo ku bilowda https \nhadaba soo koobi karayso\nkadibna waxad past ku dhahda sheger pay\n ama qoraalka hoose ee ku qoran transaction ID")
+  }
+</script>
+
+
+
+
+<p id="notfoundmessage" style="display: none;text-align: center;font-size: 18px;color: red;font-weight: bold;margin-top: 20px;">
+Food Not Found!!
+</p>
+
+
+<div class="grid">
+
+
+
+
+
+
+<div class="item">
+    Kalankal & salad
+    <div class="price">760 ETB</div>
+    <button onclick="window.location.href='https://pay.shegerpay.com/25A7A8E1'">Pay 760 ETB</button>
+</div>
+
+
+
+
+
+
+
+
+  <div class="item">
+
+   special omelette
+
+    <div class="price">260 ETB</div>
+
+    
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/DFB1C2BE'
+    ">
+   Pay 260 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    normal omelette
+
+    <div class="price">260 ETB</div>
+
+    <button onclick="
+      window.location.href='https://pay.shegerpay.com/DFB1C2BE'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+
+  <div class="item">
+
+    egg with meat
+
+    <div class="price">260 ETB</div>
+
+    
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/DFB1C2BE'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+
+
+
+  <div class="item">
+
+   egg with tuna
+
+    <div class="price">260 ETB</div>
+
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/DFB1C2BE'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+  
+  <div class="item">
+
+    egg sandwich
+
+    <div class="price">260 ETB</div>
+
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/DFB1C2BE'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+  
+  <div class="item">
+
+    tap sandwich
+
+    <div class="price">260 ETB</div>
+
+
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/DFB1C2BE'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   scrambled egg
+
+    <div class="price">260 ETB</div>
+
+
+    <button onclick="
+       window.location.href='https://pay.shegerpay.com/DFB1C2BE'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+
+
+<!-- 630 ETB -->
+<div class="item">
+    basto with kalankal
+    <div class="price">630 ETB</div>
+    <button onclick="window.location.href=''">Pay 630 ETB</button>
+</div>
+
+<div class="item">
+    Bariis with kalankal
+    <div class="price">630 ETB</div>
+    <button onclick="window.location.href=''">Pay 630 ETB</button>
+</div>
+
+<!-- 580 ETB -->
+<div class="item">
+    Special pizza
+    <div class="price">580 ETB</div>
+    <button onclick="window.location.href=''">Pay 580 ETB</button>
+</div>
+
+<!-- 570 ETB -->
+<div class="item">
+    Normal kalankal
+    <div class="price">570 ETB</div>
+    <button onclick="window.location.href=''">Pay 570 ETB</button>
+</div>
+
+<!-- 540 ETB -->
+<div class="item">
+    Chicken pizza
+    <div class="price">540 ETB</div>
+    <button onclick="window.location.href=''">Pay 540 ETB</button>
+</div>
+
+<!-- 530 ETB -->
+<div class="item">
+    Chicken with rice
+    <div class="price">530 ETB</div>
+    <button onclick="window.location.href=''">Pay 530 ETB</button>
+</div>
+
+<div class="item">
+    Chicken with basta
+    <div class="price">530 ETB</div>
+    <button onclick="window.location.href=''">Pay 530 ETB</button>
+</div>
+
+<div class="item">
+    Tipsi with Rice
+    <div class="price">530 ETB</div>
+    <button onclick="window.location.href=''">Pay 530 ETB</button>
+</div>
+
+<div class="item">
+    Tipsi with basta
+    <div class="price">530 ETB</div>
+    <button onclick="window.location.href=''">Pay 530 ETB</button>
+</div>
+
+<div class="item">
+    chicken leg &basto
+    <div class="price">530 ETB</div>
+    <button onclick="window.location.href=''">Pay 530 ETB</button>
+</div>
+
+<div class="item">
+    Chicken leg &baris
+    <div class="price">530 ETB</div>
+    <button onclick="window.location.href=''">Pay 530 ETB</button>
+</div>
+
+<div class="item">
+    Tuna pizza
+    <div class="price">530 ETB</div>
+    <button onclick="window.location.href=''">Pay 530 ETB</button>
+</div>
+
+<!-- 520 ETB -->
+<div class="item">
+    Haway pizza
+    <div class="price">520 ETB</div>
+    <button onclick="window.location.href=''">Pay 520 ETB</button>
+</div>
+
+<!-- 510 ETB -->
+<div class="item">
+    Chicken burger
+    <div class="price">510 ETB</div>
+    <button onclick="window.location.href=''">Pay 510 ETB</button>
+</div>
+
+<!-- 490 ETB -->
+<div class="item">
+    Chicken shuwarma
+    <div class="price">490 ETB</div>
+    <button onclick="window.location.href=''">Pay 490 ETB</button>
+</div>
+
+<div class="item">
+    Vegetable pizza
+    <div class="price">490 ETB</div>
+    <button onclick="window.location.href=''">Pay 490 ETB</button>
+</div>
+
+<div class="item">
+    Margherita pizza
+    <div class="price">490 ETB</div>
+    <button onclick="window.location.href=''">Pay 490 ETB</button>
+</div>
+
+<!-- 470 ETB -->
+<div class="item">
+    Shuwarma with Tuna
+    <div class="price">470 ETB</div>
+    <button onclick="window.location.href=''">Pay 470 ETB</button>
+</div>
+
+<div class="item">
+    Shuwarma with meat
+    <div class="price">470 ETB</div>
+    <button onclick="window.location.href=''">Pay 470 ETB</button>
+</div>
+
+<!-- 440 ETB -->
+<div class="item">
+    Chicken sandwich
+    <div class="price">440 ETB</div>
+    <button onclick="window.location.href=''">Pay 440 ETB</button>
+</div>
+
+<!-- 430 ETB -->
+<div class="item">
+    Special Burger
+    <div class="price">430 ETB</div>
+    <button onclick="window.location.href=''">Pay 430 ETB</button>
+</div>
+
+<div class="item">
+    Special sandwich
+    <div class="price">430 ETB</div>
+    <button onclick="window.location.href=''">Pay 430 ETB</button>
+</div>
+
+<div class="item">
+    Shuuro basardiin
+    <div class="price">430 ETB</div>
+    <button onclick="window.location.href=''">Pay 430 ETB</button>
+</div>
+
+<!-- 420 ETB -->
+<div class="item">
+    Cheese Burger
+    <div class="price">420 ETB</div>
+    <button onclick="window.location.href=''">Pay 420 ETB</button>
+</div>
+
+<div class="item">
+    Tuna sandwich
+    <div class="price">420 ETB</div>
+    <button onclick="window.location.href=''">Pay 420 ETB</button>
+</div>
+
+<div class="item">
+    Tuna club sandwich
+    <div class="price">420 ETB</div>
+    <button onclick="window.location.href=''">Pay 420 ETB</button>
+</div>
+
+<div class="item">
+    Club sandwich
+    <div class="price">420 ETB</div>
+    <button onclick="window.location.href=''">Pay 420 ETB</button>
+</div>
+
+<div class="item">
+    Canjeero Tipsi
+    <div class="price">420 ETB</div>
+    <button onclick="window.location.href=''">Pay 420 ETB</button>
+</div>
+
+<div class="item">
+    Chicken Tipsi
+    <div class="price">420 ETB</div>
+    <button onclick="window.location.href=''">Pay 420 ETB</button>
+</div>
+
+<!-- 390 ETB -->
+<div class="item">
+    Normal Burger
+    <div class="price">390 ETB</div>
+    <button onclick="window.location.href=''">Pay 390 ETB</button>
+</div>
+
+<div class="item">
+    Shuwarma with veget
+    <div class="price">390 ETB</div>
+    <button onclick="window.location.href=''">Pay 390 ETB</button>
+</div>
+
+<div class="item">
+    Special salad
+    <div class="price">390 ETB</div>
+    <button onclick="window.location.href=''">Pay 390 ETB</button>
+</div>
+
+<div class="item">
+    Chicken salad
+    <div class="price">390 ETB</div>
+    <button onclick="window.location.href=''">Pay 390 ETB</button>
+</div>
+
+<div class="item">
+    Special vegetable
+    <div class="price">390 ETB</div>
+    <button onclick="window.location.href=''">Pay 390 ETB</button>
+</div>
+
+<!-- 380 ETB -->
+<div class="item">
+    Egg sandwich
+    <div class="price">380 ETB</div>
+    <button onclick="window.location.href=''">Pay 380 ETB</button>
+</div>
+
+<!-- 370 ETB -->
+<div class="item">
+    Vegetable Burger
+    <div class="price">370 ETB</div>
+    <button onclick="window.location.href=''">Pay 370 ETB</button>
+</div>
+
+<!-- 360 ETB -->
+<div class="item">
+    Tuna with salad
+    <div class="price">360 ETB</div>
+    <button onclick="window.location.href=''">Pay 360 ETB</button>
+</div>
+
+<!-- 320 ETB -->
+<div class="item">
+    Xulbad & Canjeero
+    <div class="price">320 ETB</div>
+    <button onclick="window.location.href=''">Pay 320 ETB</button>
+</div>
+
+<!-- 300 ETB -->
+<div class="item">
+    Bayacaynat
+    <div class="price">300 ETB</div>
+    <button onclick="window.location.href=''">Pay 300 ETB</button>
+</div>
+
+<!-- 295 ETB -->
+<div class="item">
+    FRUIT PUNCH
+    <div class="price">295 ETB</div>
+    <button onclick="window.location.href=''">Pay 295 ETB</button>
+</div>
+
+<!-- 290 ETB -->
+<div class="item">
+    Tuna with basta
+    <div class="price">290 ETB</div>
+    <button onclick="window.location.href=''">Pay 290 ETB</button>
+</div>
+
+<div class="item">
+    Tuna with rice
+    <div class="price">290 ETB</div>
+    <button onclick="window.location.href=''">Pay 290 ETB</button>
+</div>
+
+<!-- 270 ETB -->
+<div class="item">
+    SPECIAL AVOCADO
+    <div class="price">270 ETB</div>
+    <button onclick="window.location.href=''">Pay 270 ETB</button>
+</div>
+
+<!-- 260 ETB -->
+<div class="item">
+    SPECIAL MAMUS JUICE
+    <div class="price">260 ETB</div>
+    <button onclick="window.location.href=''">Pay 260 ETB</button>
+</div>
+
+<div class="item">
+    SPECIAL MAANGO
+    <div class="price">260 ETB</div>
+    <button onclick="window.location.href=''">Pay 260 ETB</button>
+</div>
+
+<div class="item">
+    MAANGO MILK SHAKE
+    <div class="price">260 ETB</div>
+    <button onclick="window.location.href=''">Pay 260 ETB</button>
+</div>
+
+<!-- 250 ETB -->
+<div class="item">
+    SPECIAL JUICE
+    <div class="price">250 ETB</div>
+    <button onclick="window.location.href=''">Pay 250 ETB</button>
+</div>
+
+<div class="item">
+    STRAWBERRY SHAKE
+    <div class="price">250 ETB</div>
+    <button onclick="window.location.href=''">Pay 250 ETB</button>
+</div>
+
+<div class="item">
+    LAWS JUICE
+    <div class="price">250 ETB</div>
+    <button onclick="window.location.href=''">Pay 250 ETB</button>
+</div>
+
+<div class="item">
+    STRAWBERRY LAWS
+    <div class="price">250 ETB</div>
+    <button onclick="window.location.href=''">Pay 250 ETB</button>
+</div>
+
+<div class="item">
+    MAANGO JUICE
+    <div class="price">250 ETB</div>
+    <button onclick="window.location.href=''">Pay 250 ETB</button>
+</div>
+
+<div class="item">
+    ORANGE JUICE
+    <div class="price">250 ETB</div>
+    <button onclick="window.location.href=''">Pay 250 ETB</button>
+</div>
+
+<div class="item">
+    Shuuro wat
+    <div class="price">250 ETB</div>
+    <button onclick="window.location.href=''">Pay 250 ETB</button>
+</div>
+
+<!-- 245 ETB -->
+<div class="item">
+    AVOCADO & HONEY
+    <div class="price">245 ETB</div>
+    <button onclick="window.location.href=''">Pay 245 ETB</button>
+</div>
+
+<div class="item">
+    CARROT JUICE
+    <div class="price">245 ETB</div>
+    <button onclick="window.location.href=''">Pay 245 ETB</button>
+</div>
+
+<!-- 240 ETB -->
+<div class="item">
+    AVOCADO MILK SHAKE
+    <div class="price">240 ETB</div>
+    <button onclick="window.location.href=''">Pay 240 ETB</button>
+</div>
+
+<div class="item">
+    BANANA MILK SHAKE
+    <div class="price">240 ETB</div>
+    <button onclick="window.location.href=''">Pay 240 ETB</button>
+</div>
+
+<div class="item">
+    PAPAYA MILK SHAKE
+    <div class="price">240 ETB</div>
+    <button onclick="window.location.href=''">Pay 240 ETB</button>
+</div>
+
+<div class="item">
+    HAAJI PAPAYA
+    <div class="price">240 ETB</div>
+    <button onclick="window.location.href=''">Pay 240 ETB</button>
+</div>
+
+<div class="item">
+    STRAWBERRY JUICE
+    <div class="price">240 ETB</div>
+    <button onclick="window.location.href=''">Pay 240 ETB</button>
+</div>
+
+<!-- 330 ETB -->
+<div class="item">
+    Mixed salad
+    <div class="price">330 ETB</div>
+    <button onclick="window.location.href=''">Pay 330 ETB</button>
+</div>
+
+<div class="item">
+    Fruit salad
+    <div class="price">330 ETB</div>
+    <button onclick="window.location.href=''">Pay 330 ETB</button>
+</div>
+
+<!-- 220 ETB -->
+<div class="item">
+    MIXED JUICE
+    <div class="price">220 ETB</div>
+    <button onclick="window.location.href=''">Pay 220 ETB</button>
+</div>
+
+<div class="item">
+    MIXED JUICE A.M
+    <div class="price">220 ETB</div>
+    <button onclick="window.location.href=''">Pay 220 ETB</button>
+</div>
+
+<div class="item">
+    Beans with jabaati
+    <div class="price">220 ETB</div>
+    <button onclick="window.location.href=''">Pay 220 ETB</button>
+</div>
+
+<!-- 200 ETB -->
+<div class="item">
+    Normal basta
+    <div class="price">200 ETB</div>
+    <button onclick="window.location.href=''">Pay 200 ETB</button>
+</div>
+
+<div class="item">
+    Normal rice
+    <div class="price">200 ETB</div>
+    <button onclick="window.location.href=''">Pay 200 ETB</button>
+</div>
+
+<div class="item">
+    Makarone
+    <div class="price">200 ETB</div>
+    <button onclick="window.location.href=''">Pay 200 ETB</button>
+</div>
+
+<div class="item">
+    HABHAB JUICE
+    <div class="price">200 ETB</div>
+    <button onclick="window.location.href=''">Pay 200 ETB</button>
+</div>
+
+<!-- 190 ETB -->
+<div class="item">
+    Full Suudaani.
+    <div class="price">190 ETB</div>
+    <button onclick="window.location.href=''">Pay 190 ETB</button>
+</div>
+
+<!-- 180 ETB -->
+<div class="item">
+    Special jaabti
+    <div class="price">180 ETB</div>
+    <button onclick="window.location.href=''">Pay 180 ETB</button>
+</div>
+
+<div class="item">
+    AVOCADO JUICE
+    <div class="price">180 ETB</div>
+    <button onclick="window.location.href=''">Pay 180 ETB</button>
+</div>
+
+<div class="item">
+    PAPAYA JUICE
+    <div class="price">180 ETB</div>
+    <button onclick="window.location.href=''">Pay 180 ETB</button>
+</div>
+
+<!-- 150 ETB -->
+<div class="item">
+    Normal jabati
+    <div class="price">150 ETB</div>
+    <button onclick="window.location.href=''">Pay 150 ETB</button>
+</div>
+
+<div class="item">
+    Chips
+    <div class="price">150 ETB</div>
+    <button onclick="window.location.href=''">Pay 150 ETB</button>
+</div>
+
+<div class="item">
+    MEDIUM FRUIT
+    <div class="price">150 ETB</div>
+    <button onclick="window.location.href=''">Pay 150 ETB</button>
+</div>
+
+<!-- 120 ETB -->
+<div class="item">
+    Cream Cake
+    <div class="price">120 ETB</div>
+    <button onclick="window.location.href=''">Pay 120 ETB</button>
+</div>
+
+<!-- 100 ETB -->
+<div class="item">
+    SMALL FRUIT
+    <div class="price">100 ETB</div>
+    <button onclick="window.location.href=''">Pay 100 ETB</button>
+</div>
+
+<!-- 80 ETB -->
+<div class="item">
+    Doqoraj Cake
+    <div class="price">80 ETB</div>
+    <button onclick="window.location.href=''">Pay 80 ETB</button>
+</div>
+
+<div class="item">
+    SOFT Cake
+    <div class="price">80 ETB</div>
+    <button onclick="window.location.href=''">Pay 80 ETB</button>
+</div>
+
+<div class="item">
+    laws Cake
+    <div class="price">80 ETB</div>
+    <button onclick="window.location.href=''">Pay 80 ETB</button>
+</div>
+
+<!-- 70 ETB -->
+<div class="item">
+    Doqoraj Cake (Snacks section)
+    <div class="price">70 ETB</div>
+    <button onclick="window.location.href=''">Pay 70 ETB</button>
+</div>
+
+<div class="item">
+    AMPO WATER
+    <div class="price">70 ETB</div>
+    <button onclick="window.location.href=''">Pay 70 ETB</button>
+</div>
+
+<!-- 50 ETB -->
+<div class="item">
+    Tuna sanbus
+    <div class="price">50 ETB</div>
+    <button onclick="window.location.href=''">Pay 50 ETB</button>
+</div>
+
+<div class="item">
+    FAANTO
+    <div class="price">50 ETB</div>
+    <button onclick="window.location.href=''">Pay 50 ETB</button>
+</div>
+
+<div class="item">
+    SPRITE
+    <div class="price">50 ETB</div>
+    <button onclick="window.location.href=''">Pay 50 ETB</button>
+</div>
+
+<!-- 30 ETB -->
+<div class="item">
+    Saanbuuse
+    <div class="price">30 ETB</div>
+    <button onclick="window.location.href=''">Pay 30 ETB</button>
+</div>
+
+<div class="item">
+    SMALL WATER
+    <div class="price">30 ETB</div>
+    <button onclick="window.location.href=''">Pay 30 ETB</button>
+</div>
+
+<!-- 20 ETB -->
+<div class="item">
+    Small buskud
+    <div class="price">20 ETB</div>
+    <button onclick="window.location.href=''">Pay 20 ETB</button>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="item">
+
+  suqaar morning
+
+    <div class="price">380 ETB</div>
+
+  
+    <button onclick="
+    window.location.href=''
+    ">
+      
+      Pay 380 ETB</button>
+
+  </div>
+
+  <div class="item">
+  beans with tuna
+    <div class="price">270 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 270 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    special full
+
+    <div class="price">230 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 230 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   normal full 
+
+    <div class="price">190 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 190 ETB</button>
+
+  </div>
+
+  <div class="item">
+    kimis somali
+
+    <div class="price">230 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 230 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   tuna sandwich
+
+    <div class="price">260 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 260 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   extra honey
+
+    <div class="price">50 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 50 ETB</button>
+
+  </div>
+
+  <div class="item">
+   extra canjeero
+
+    <div class="price">60 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 60 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    extra dhabo heed
+
+    <div class="price">30 ETB</div>
+
+   
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 30 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   extra milk
+
+    <div class="price">20 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   extra coffee  
+
+    <div class="price">20 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    extra lipton
+
+    <div class="price">20 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    pizza box
+
+    <div class="price">60 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 60 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   hot cup
+
+    <div class="price">20 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   Juice cup
+    <div class="price">20 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   special mechiato
+
+    <div class="price">115 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 115 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   normal machiato
+
+    <div class="price">90 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+   
+    black machiato
+
+    <div class="price">90 ETB</div>
+
+   
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   withe machiato 
+
+    <div class="price">90 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   strong machiato
+
+    <div class="price">90 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    small machiato
+
+    <div class="price">90 ETB</div>
+
+  
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    double machiato
+    <div class="price">110 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 110 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  hot chocolate
+
+    <div class="price">110 ETB</div>
+
+  
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 110 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  cuppachino
+
+    <div class="price">110 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 110 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    coffeelate
+
+    <div class="price">90 ETB</div>
+
+   
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   double coffeelate
+
+    <div class="price">105 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 105 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   machiato & chocol
+
+    <div class="price">105 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 105 ETB</button>
+
+  </div>
+
+<div class="item">
+
+   black coffee
+
+    <div class="price">90 ETB</div>
+
+   
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  
+  <div class="item">
+
+    espresso
+
+    <div class="price">90 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+     tea with milk 
+
+    <div class="price">80 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 80 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   double tealate 
+
+    <div class="price">90 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  single tealate
+
+    <div class="price">80 ETB</div>
+
+ 
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 80 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   special mamus tea
+
+    <div class="price">100 ETB</div>
+
+  
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 100 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  special mamus single
+
+    <div class="price">80 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 80 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    shakti shaahi
+
+    <div class="price">105 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 105 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   maamuus milk tea
+
+    <div class="price">100 ETB</div>
+
+ 
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 100 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+ special shaah kildhi
+
+    <div class="price">50 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 50 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   lipton tea
+
+    <div class="price">40 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 40 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  double tea
+
+    <div class="price">60 ETB</div>
+
+ 
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 60 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    black tea
+
+    <div class="price">40 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 40 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+ shaahi laws 
+
+    <div class="price">105 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 105 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   Ginger tea
+    <div class="price">40 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 40 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    Ginger with lemon
+
+    <div class="price">60 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 60 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   LEMON tea
+
+    <div class="price">40 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 40 ETB</button>
+  </div>
+<div class="item">
+    Burger box
+    <div class="price">60 ETB</div>
+    <button onclick="window.location.href='https://pay.shegerpay.com/77DEF713'">Pay 60 ETB</button>
+</div>
+
+
+</div>
+
+<script>
+
+const input = document.getElementById("searchInput");
+
+
+const notfoundmessage = document.getElementById("notfoundmessage");
+
+input.addEventListener("keyup", function(){
+    let value = input.value.toLowerCase();
+    let cards = document.querySelectorAll(".item");
+
+
+    let visiblecount = 0;
+    cards.forEach(card => {
+        let name = card.textContent.toLowerCase();
+        if(name.includes(value)){
+            card.style.display = "block";
+            visiblecount++;
+        }else{
+            card.style.display = "none";
+     
+        }
+    });
+    if (visiblecount === 0){
+      notfoundmessage.style.display ="block";
+    }
+    else{
+          notfoundmessage.style.display ="none";
+    }
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
+
